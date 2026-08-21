@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A simple, up-to-date collection of valid Minecraft Bedrock Edition versions in JSON format.
+A simple, up-to-date collection of valid Minecraft Bedrock Edition versions in JSON format. Only release versions from https://minecraft.wiki/w/Bedrock_Edition_version_history
 
 ## Overview
 
